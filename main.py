@@ -4,7 +4,12 @@ from config.settings import token
 
 
 
-from handlers.chats import rt as chat
+from handlers.test import rt as test
+from handlers.importt import rt as importt
+from statess.car_info import rt as car
+from handlers.entities import rt as entities
+from handlers.habar import rt as habar
+# from handlers.chats import rt as chat
 # from handlers.keraksiz import rt as keraksiz
 # from handlers.referal import rt as referal
 # from handlers.aniqla import rt as aniqla
@@ -29,7 +34,12 @@ async def main() :
 
     bot = Bot(token)
 
-    dp.include_router(chat)
+    dp.include_router(test)
+    dp.include_router(importt)
+    dp.include_router(car)
+    dp.include_router(entities)
+    dp.include_router(habar)
+    # dp.include_router(chat)
     # dp.include_router(referal)
     # dp.include_router(aniqla)
     # dp.include_router(date)
